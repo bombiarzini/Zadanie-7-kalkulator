@@ -1,0 +1,5 @@
+Z10.6
+-chroni je w ten sposób ze sa ukryte przed innymi uzytkownikami
+-sluza do ukrywanie zmiennych i sa pomocne jeśli nie chcemy żeby
+wyświetlali zmienne i mieli do nich dostep
+-można po porstu dopisać taka zmienna

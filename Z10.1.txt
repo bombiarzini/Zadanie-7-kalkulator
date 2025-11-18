@@ -1,0 +1,6 @@
+Z10.1
+-np. dane typu pensja i wiek sa widoczne dla każdego
+-nie ma zadnego ifa który by zabezpieczal przed nieprawidłowymi
+wartościami np. na minusie pensja
+-jest to zly pomysl, ponieważ każdy użytkownik może wyswietlic
+dane których nie chcemy żeby zobaczyl

@@ -1,0 +1,9 @@
+Z10.5
+-
+zmienne sa zle opisane, mogą się mylic zrobimy
+więcej osob
+mamy większy bałagan bo możemy uporzadkowac to klasa zamiast pisać same zmienne kolejny raz
+dane nie sa chronione tylko publiczne
+-można np. zrobić klase jako jedna osobe i tam zamiescic wszystko
+-mogą poprawić ponieważ zabezpieczymy kod przez innymi osobami
+i nie każdy i nie w każdym miejscu będzie mogl wyswietlac dane osob
